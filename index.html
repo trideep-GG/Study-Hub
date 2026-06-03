@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>STUDY HUB</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#000;
+    color:#fff;
+    overflow-x:hidden;
+}
+
+/* Background Glow */
+body::before{
+    content:'';
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:
+    radial-gradient(circle at 20% 20%, rgba(255,136,0,0.15), transparent 25%),
+    radial-gradient(circle at 80% 80%, rgba(255,136,0,0.12), transparent 25%);
+    z-index:-1;
+}
+
+/* Header */
+header{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:30px 20px;
+}
+
+.logo{
+    font-size:65px;
+    font-weight:900;
+}
+
+.study{
+    color:white;
+}
+
+.hub{
+    color:#ff8800;
+    border:4px solid #ff8800;
+    padding:4px 18px;
+    border-radius:10px;
+    margin-left:10px;
+}
+
+/* Hero */
+.hero{
+    min-height:80vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:60px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    max-width:800px;
+    color:#ccc;
+    font-size:20px;
+    line-height:1.8;
+}
+
+.join-btn{
+    margin-top:35px;
+    background:#ff8800;
+    color:black;
+    text-decoration:none;
+    padding:16px 40px;
+    font-size:20px;
+    font-weight:bold;
+    border-radius:10px;
+    transition:.3s;
+    box-shadow:0 0 20px rgba(255,136,0,0.5);
+}
+
+.join-btn:hover{
+    transform:translateY(-3px);
+    box-shadow:0 0 30px rgba(255,136,0,0.8);
+}
+
+/* Stats */
+.stats{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:30px;
+    padding:40px 20px;
+}
+
+.stat{
+    background:#111;
+    border:1px solid #222;
+    padding:25px;
+    border-radius:15px;
+    min-width:220px;
+    text-align:center;
+}
+
+.stat h2{
+    color:#ff8800;
+    margin-bottom:10px;
+}
+
+/* Features */
+.features{
+    padding:80px 20px;
+}
+
+.features h2{
+    text-align:center;
+    font-size:42px;
+    margin-bottom:40px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+    max-width:1200px;
+    margin:auto;
+}
+
+.card{
+    background:#111;
+    border:1px solid #222;
+    padding:30px;
+    border-radius:15px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+    border-color:#ff8800;
+}
+
+.card h3{
+    color:#ff8800;
+    margin-bottom:15px;
+}
+
+/* Footer */
+footer{
+    margin-top:60px;
+    padding:30px;
+    text-align:center;
+    color:#888;
+    border-top:1px solid #222;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        <span class="study">STUDY</span>
+        <span class="hub">HUB</span>
+    </div>
+</header>
+
+<section class="hero">
+    <h1>Welcome to STUDY HUB</h1>
+
+    <p>
+        Join our Discord community to study together,
+        share notes, solve doubts, stay motivated,
+        and achieve your academic goals with students
+        from around the world.
+    </p>
+
+    <a href="https://discord.gg/tUZx79erxU"
+       target="_blank"
+       class="join-btn">
+       🚀 Join Discord Server
+    </a>
+</section>
+
+<section class="stats">
+    <div class="stat">
+        <h2>📚 Study</h2>
+        <p>Focused learning environment</p>
+    </div>
+
+    <div class="stat">
+        <h2>📝 Notes</h2>
+        <p>Share and access resources</p>
+    </div>
+
+    <div class="stat">
+        <h2>❓ Doubts</h2>
+        <p>Get help from community members</p>
+    </div>
+</section>
+
+<section class="features">
+
+    <h2>Why Join Us?</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>📖 Study Sessions</h3>
+            <p>Daily productive study rooms and accountability channels.</p>
+        </div>
+
+        <div class="card">
+            <h3>🧠 Doubt Solving</h3>
+            <p>Ask questions and get answers from fellow students.</p>
+        </div>
+
+        <div class="card">
+            <h3>📄 Notes Sharing</h3>
+            <p>Exchange notes, PDFs and educational resources.</p>
+        </div>
+
+        <div class="card">
+            <h3>🏆 Challenges</h3>
+            <p>Participate in study challenges and improve consistency.</p>
+        </div>
+
+        <div class="card">
+            <h3>🎯 Goal Tracking</h3>
+            <p>Stay accountable and track your progress.</p>
+        </div>
+
+        <div class="card">
+            <h3>🌍 Community</h3>
+            <p>Meet students from different backgrounds and learn together.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+    © 2026 STUDY HUB • Learn Together • Grow Together
+</footer>
+
+</body>
+</html>
